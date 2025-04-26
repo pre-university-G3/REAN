@@ -4,8 +4,8 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "dev": "vite",
-    "build": "npm run generate-html && vite build",
+    "dev": "node init && vite",
+    "build": "node init && npm run generate-html && vite build",
     "generate-html": "mkdir -p dist && cp index.html dist/",
     "lint": "eslint .",
     "preview": "vite preview",
